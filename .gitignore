@@ -1,0 +1,12 @@
+node_modules/
+.next/
+dist/
+.expo/
+.turbo/
+*.log
+.env
+.env.local
+.DS_Store
+
+.env
+packages/db/.env
