@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { Bell, BellOff, Trash2 } from "lucide-react";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../../../lib/trpc";
 
 function formatNaira(value: bigint | number | null) {
   if (value == null) return null;

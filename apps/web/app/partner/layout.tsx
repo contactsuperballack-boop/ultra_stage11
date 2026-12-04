@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { RouteGuard } from "@/components/RouteGuard";
-import { HOME_SERVICES_ENABLED } from "@/lib/featureFlags";
+import { RouteGuard } from "../../components/RouteGuard";
+import { HOME_SERVICES_ENABLED } from "../../lib/featureFlags";
 
 export default function PartnerLayout({ children }: { children: React.ReactNode }) {
   // Provider onboarding remains gated until the approved Home Services

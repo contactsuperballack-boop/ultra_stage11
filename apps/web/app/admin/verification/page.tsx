@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../../../lib/trpc";
 
 // Remediation (Phase 1 trust boundary repair, item 3): a small button that
 // fetches a fresh, short-lived signed URL on click rather than a static

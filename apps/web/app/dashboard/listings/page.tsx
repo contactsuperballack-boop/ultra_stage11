@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../../../lib/trpc";
 import { AlertTriangle, Info } from "lucide-react";
 
 const STATUS_STYLES: Record<string, string> = {

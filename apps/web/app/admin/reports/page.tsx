@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../../../lib/trpc";
 
 const REASON_LABELS: Record<string, string> = {
   DUPLICATE_LISTING: "Duplicate listing",

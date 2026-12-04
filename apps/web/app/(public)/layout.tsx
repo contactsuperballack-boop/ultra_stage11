@@ -1,6 +1,6 @@
-import { SiteHeader } from "@/components/SiteHeader";
-import { SiteFooter } from "@/components/SiteFooter";
-import { CompareProvider } from "@/components/CompareProvider";
+import { SiteHeader } from "../../components/SiteHeader";
+import { SiteFooter } from "../../components/SiteFooter";
+import { CompareProvider } from "../../components/CompareProvider";
 
 export default function PublicLayout({ children }: { children: React.ReactNode }) {
   return (

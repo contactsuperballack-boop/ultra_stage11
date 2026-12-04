@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 import { useRouter } from "next/navigation";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../lib/trpc";
 
 type Role = "BUYER" | "REALTOR" | "PROVIDER" | "ADMIN" | "SUPER_ADMIN";
 

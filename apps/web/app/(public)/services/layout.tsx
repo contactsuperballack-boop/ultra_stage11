@@ -1,4 +1,4 @@
-import { HOME_SERVICES_ENABLED } from "@/lib/featureFlags";
+import { HOME_SERVICES_ENABLED } from "../../../lib/featureFlags";
 
 /**
  * Server-side Home Services pilot gate. The feature is included in MVP scope,

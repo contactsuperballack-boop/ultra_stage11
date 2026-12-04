@@ -2,9 +2,9 @@
 
 import { Suspense, useEffect, useRef, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
-import { trpc } from "@/lib/trpc";
-import { session } from "@/lib/session";
-import { PHASE2_ENABLED } from "@/lib/featureFlags";
+import { trpc } from "../../../../lib/trpc";
+import { session } from "../../../../lib/session";
+import { PHASE2_ENABLED } from "../../../../lib/featureFlags";
 // Deep imports: pure helpers, no Prisma in the browser bundle.
 import { formatNigerianPhone, normalizeNigerianPhone } from "@ultra/db/src/phone";
 import { landingFor, safeNextPath } from "@ultra/db/src/redirect";

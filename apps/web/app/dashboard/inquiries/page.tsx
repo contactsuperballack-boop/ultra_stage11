@@ -1,8 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { trpc } from "@/lib/trpc";
-import { InspectionCards } from "@/components/InspectionCards";
+import { trpc } from "../../../lib/trpc";
+import { InspectionCards } from "../../../components/InspectionCards";
 
 // Readiness §4F — status labels derived from data already on the thread,
 // not new schema. "Viewing requested/scheduled" would need a tracked field

@@ -2,11 +2,11 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../lib/trpc";
 import { Search as SearchIcon } from "lucide-react";
-import { ListingCard } from "@/components/ListingCard";
-import { ListingGridSkeleton } from "@/components/ListingCardSkeleton";
-import { useDebouncedValue } from "@/lib/useDebouncedValue";
+import { ListingCard } from "./ListingCard";
+import { ListingGridSkeleton } from "./ListingCardSkeleton";
+import { useDebouncedValue } from "../lib/useDebouncedValue";
 // Deep import: pure rules (category-aware price ranges, sort, which filters apply), no Prisma in the browser bundle.
 import { PRICE_RANGES, filterApplies, sortOptionsFor, type SortOption } from "@ultra/db/src/searchFilters";
 

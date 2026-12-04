@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { MapPin } from "lucide-react";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../lib/trpc";
 
 // Real counts from listings.areaCounts. Areas with no LIVE listings are
 // still shown (people search by district) but never with a made-up count.

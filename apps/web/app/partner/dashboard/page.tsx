@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../../../lib/trpc";
 import { Briefcase, Inbox, CheckCircle2, Wallet, Sparkles, CalendarClock, FileText, Activity, ArrowUpRight } from "lucide-react";
 
 function formatNaira(n: bigint | number) { return `₦${Number(n).toLocaleString("en-NG")}`; }

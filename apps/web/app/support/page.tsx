@@ -1,8 +1,8 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { trpc } from "@/lib/trpc";
-import { uploadFile } from "@/lib/upload";
+import { trpc } from "../../lib/trpc";
+import { uploadFile } from "../../lib/upload";
 
 const MAX_SUPPORT_PDF_BYTES = 10 * 1024 * 1024;
 

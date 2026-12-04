@@ -1,10 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../../../../lib/trpc";
 import { Building2, MapPin } from "lucide-react";
-import { RealtorVerificationBadges } from "@/components/VerificationBadges";
-import { ProjectInformation, PropertyFilm } from "@/components/ListingProfileSections";
+import { RealtorVerificationBadges } from "../../../../components/VerificationBadges";
+import { ProjectInformation, PropertyFilm } from "../../../../components/ListingProfileSections";
 // Deep import: pure, no Prisma in the browser bundle.
 import { youTubeThumbnailUrl } from "@ultra/db/src/youtube";
 

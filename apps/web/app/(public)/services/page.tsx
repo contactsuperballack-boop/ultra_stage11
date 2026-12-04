@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../../../lib/trpc";
 import { Check, Sparkles, MapPin, Wrench, House, ShieldCheck } from "lucide-react";
 
 const SPECIALTY_LABELS: Record<string, string> = {

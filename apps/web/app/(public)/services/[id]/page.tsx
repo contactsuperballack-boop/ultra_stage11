@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../../../../lib/trpc";
 import { Check, MapPin, User } from "lucide-react";
 // Deep import: pure helper, no Prisma in the browser bundle.
 import { youTubeEmbedUrl } from "@ultra/db/src/youtube";

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../../../lib/trpc";
 import Link from "next/link";
 import { AlertTriangle, Bookmark, CalendarCheck, Heart, LayoutDashboard } from "lucide-react";
 

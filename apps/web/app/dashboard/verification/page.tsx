@@ -1,8 +1,8 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { trpc } from "@/lib/trpc";
-import { uploadFile } from "@/lib/upload";
+import { trpc } from "../../../lib/trpc";
+import { uploadFile } from "../../../lib/upload";
 import { Check, Upload, Loader2, ChevronLeft, Clock, ShieldCheck, Building2, FileText } from "lucide-react";
 
 // Readiness §4D — a guided, resumable multi-step flow rather than one long

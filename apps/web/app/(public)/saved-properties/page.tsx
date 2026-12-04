@@ -2,8 +2,8 @@
 
 import Link from "next/link";
 import { Heart } from "lucide-react";
-import { trpc } from "@/lib/trpc";
-import { ListingCard } from "@/components/ListingCard";
+import { trpc } from "../../../lib/trpc";
+import { ListingCard } from "../../../components/ListingCard";
 
 export default function SavedPropertiesPage() {
   const { data: listings, isLoading, error } = trpc.savedListings.list.useQuery();

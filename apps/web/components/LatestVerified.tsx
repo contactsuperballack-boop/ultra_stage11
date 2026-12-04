@@ -1,9 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { trpc } from "@/lib/trpc";
-import { ListingCard } from "@/components/ListingCard";
-import { ListingGridSkeleton } from "@/components/ListingCardSkeleton";
+import { trpc } from "../lib/trpc";
+import { ListingCard } from "./ListingCard";
+import { ListingGridSkeleton } from "./ListingCardSkeleton";
 
 export function LatestVerified() {
   const { data, isLoading } = trpc.listings.search.useQuery({ verifiedOnly: true, limit: 6 });

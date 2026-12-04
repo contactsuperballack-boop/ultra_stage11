@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../../../lib/trpc";
 import { Wallet, ArrowUpRight } from "lucide-react";
 import { billingStateLabel } from "@ultra/db";
 

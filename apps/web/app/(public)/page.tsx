@@ -1,9 +1,9 @@
 import { ShieldCheck } from "lucide-react";
-import { HomeSearch } from "@/components/HomeSearch";
-import { CategoryTiles } from "@/components/CategoryTiles";
-import { ExploreByLocation } from "@/components/ExploreByLocation";
-import { LatestVerified } from "@/components/LatestVerified";
-import { HomeDevelopments } from "@/components/HomeDevelopments";
+import { HomeSearch } from "../../components/HomeSearch";
+import { CategoryTiles } from "../../components/CategoryTiles";
+import { ExploreByLocation } from "../../components/ExploreByLocation";
+import { LatestVerified } from "../../components/LatestVerified";
+import { HomeDevelopments } from "../../components/HomeDevelopments";
 
 export default function Home() {
   return (

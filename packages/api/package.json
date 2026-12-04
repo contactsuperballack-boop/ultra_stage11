@@ -20,7 +20,7 @@
     "@aws-sdk/s3-request-presigner": "^3.637.0"
   },
   "devDependencies": {
-    "typescript": "^5.5.4",
+    "typescript": "catalog:",
     "@types/jsonwebtoken": "^9.0.6",
     "vitest": "^2.0.5",
     "tsx": "^4.16.2",

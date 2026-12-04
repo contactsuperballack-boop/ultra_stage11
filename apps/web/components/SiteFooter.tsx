@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { SUPPORT_EMAIL, SUPPORT_WHATSAPP } from "@/lib/support";
-import { MORTGAGE_ENABLED } from "@/lib/featureFlags";
+import { SUPPORT_EMAIL, SUPPORT_WHATSAPP } from "../lib/support";
+import { MORTGAGE_ENABLED } from "../lib/featureFlags";
 
 // Services lives in the header nav, not here. Support channels only render
 // when configured (see lib/support.ts).

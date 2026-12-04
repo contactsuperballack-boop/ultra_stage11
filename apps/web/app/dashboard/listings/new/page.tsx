@@ -3,9 +3,9 @@
 import Link from "next/link";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { trpc } from "@/lib/trpc";
-import { uploadFile } from "@/lib/upload";
-import { calculateImageDHash } from "@/lib/imageHash";
+import { trpc } from "../../../../lib/trpc";
+import { uploadFile } from "../../../../lib/upload";
+import { calculateImageDHash } from "../../../../lib/imageHash";
 import { X, Upload, Film, Loader2, Eye, EyeOff } from "lucide-react";
 // Deep import: pure list, avoids pulling the Prisma client into the browser bundle.
 import { featuresForKind, sanitizeFeatures } from "@ultra/db/src/listingFeatures";

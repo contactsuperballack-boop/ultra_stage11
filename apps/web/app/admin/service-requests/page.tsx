@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../../../lib/trpc";
 
 const STATUSES = ["ALL", "REQUESTED", "PROPOSAL_PENDING", "ACCEPTED", "DECLINED", "IN_PROGRESS", "COMPLETED", "CANCELLED"] as const;
 const CATEGORY_LABELS: Record<string, string> = {

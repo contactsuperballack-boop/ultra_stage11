@@ -1,4 +1,4 @@
-import { PHASE2_ENABLED } from "@/lib/featureFlags";
+import { PHASE2_ENABLED } from "../../../lib/featureFlags";
 
 /** Sprint 3 — same freeze as app/(public)/services/layout.tsx, applied to the customer bookings surface. */
 export default function BookingsLayout({ children }: { children: React.ReactNode }) {

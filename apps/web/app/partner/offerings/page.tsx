@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../../../lib/trpc";
 import { Loader2, Plus, Pause, Play } from "lucide-react";
 
 const CATEGORY_LABELS: Record<string, string> = {

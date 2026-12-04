@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { RouteGuard } from "@/components/RouteGuard";
-import { LowBalanceBanner } from "@/components/LowBalanceBanner";
+import { RouteGuard } from "../../components/RouteGuard";
+import { LowBalanceBanner } from "../../components/LowBalanceBanner";
 
 export default function DashboardLayout({ children }: { children: React.ReactNode }) {
   return (

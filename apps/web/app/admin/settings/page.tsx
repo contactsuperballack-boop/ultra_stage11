@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../../../lib/trpc";
 import { Loader2, Check } from "lucide-react";
 
 export default function PlatformSettingsPage() {

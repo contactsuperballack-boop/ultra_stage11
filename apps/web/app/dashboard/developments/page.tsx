@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../../../lib/trpc";
 import { extractYouTubeVideoId } from "@ultra/db/src/youtube";
 
 const field = "w-full border border-stone-300 rounded-lg px-3 py-2 text-sm outline-none focus:border-emerald-800";

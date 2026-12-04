@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Home, Key, Trees, Landmark, Wrench } from "lucide-react";
-import { MORTGAGE_ENABLED } from "@/lib/featureFlags";
+import { MORTGAGE_ENABLED } from "../lib/featureFlags";
 
 const TILES = [
   { href: "/buy", label: "Buy", sub: "Homes for sale", icon: Home },

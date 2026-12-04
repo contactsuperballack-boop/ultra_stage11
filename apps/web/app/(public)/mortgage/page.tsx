@@ -1,8 +1,8 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { MortgageCalculator } from "@/components/MortgageCalculator";
-import { MORTGAGE_ENABLED } from "@/lib/featureFlags";
+import { MortgageCalculator } from "../../../components/MortgageCalculator";
+import { MORTGAGE_ENABLED } from "../../../lib/featureFlags";
 
 export const metadata: Metadata = {
   title: MORTGAGE_ENABLED ? "Mortgage calculator — ULTRA" : "Mortgage — coming soon — ULTRA",

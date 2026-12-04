@@ -10,3 +10,11 @@ dist/
 
 .env
 packages/db/.env
+
+apps/web/app_backup/
+
+apps/web/app_backup/
+
+.env.txt
+
+.next.config.js

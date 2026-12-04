@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { CalendarCheck } from "lucide-react";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../../../lib/trpc";
 import { INSPECTION_STATUS_LABELS, formatInspectionDate, kindLabel, slotLabel } from "@ultra/db/src/inspection";
 
 const ACTION_LABELS: Record<string, string> = { CANCEL: "Cancel request", ACCEPT_RESCHEDULE: "Accept new time" };

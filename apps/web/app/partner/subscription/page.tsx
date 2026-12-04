@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../../../lib/trpc";
 import { Sparkles, Check } from "lucide-react";
 
 export default function PartnerSubscriptionPage() {

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { RouteGuard } from "@/components/RouteGuard";
+import { RouteGuard } from "../../components/RouteGuard";
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {
   return (

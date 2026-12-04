@@ -3,9 +3,9 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../lib/trpc";
 import { MapPin, BedDouble, Bath, Ruler, Heart, ImageOff, ArrowLeftRight, Check } from "lucide-react";
-import { useCompare } from "@/components/CompareProvider";
+import { useCompare } from "./CompareProvider";
 
 function formatNaira(n: bigint | number) {
   const num = Number(n);

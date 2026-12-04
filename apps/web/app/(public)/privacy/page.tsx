@@ -1,5 +1,5 @@
 "use client";
-import { SUPPORT_EMAIL } from "@/lib/support";
+import { SUPPORT_EMAIL } from "../../../lib/support";
 
 export default function PrivacyPolicyPage() {
   return (

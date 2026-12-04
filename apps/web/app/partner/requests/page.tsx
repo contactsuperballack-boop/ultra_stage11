@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../../../lib/trpc";
 import { Loader2 } from "lucide-react";
 import { formatAutoConfirmDeadline } from "@ultra/db/src/servicePriceTiming";
 

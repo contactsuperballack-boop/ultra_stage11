@@ -1,9 +1,9 @@
 "use client";
 
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../../../../lib/trpc";
 import { Calendar, Home, Clock } from "lucide-react";
-import { RealtorVerificationBadges } from "@/components/VerificationBadges";
-import { ListingCard } from "@/components/ListingCard";
+import { RealtorVerificationBadges } from "../../../../components/VerificationBadges";
+import { ListingCard } from "../../../../components/ListingCard";
 
 // Public realtor profile. Shows only what the platform can stand behind:
 // verification status, tenure, live listings and measured reply time.

@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../../../lib/trpc";
 export default function AdminManagementPage() {
  const [name,setName]=useState(""); const [phone,setPhone]=useState(""); const [reason,setReason]=useState<Record<string,string>>({}); const utils=trpc.useUtils();
  const admins=trpc.admin.listAdmins.useQuery(); const logs=trpc.admin.auditLogs.useQuery({limit:50});

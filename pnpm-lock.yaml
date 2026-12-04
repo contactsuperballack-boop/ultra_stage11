@@ -4,6 +4,12 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+catalogs:
+  default:
+    typescript:
+      specifier: 5.7.2
+      version: 5.7.2
+
 importers:
 
   .:
@@ -15,8 +21,8 @@ importers:
         specifier: ^2.1.0
         version: 2.11.13
       typescript:
-        specifier: ^5.5.4
-        version: 5.9.3
+        specifier: ^5.7.2
+        version: 5.7.2
 
   apps/mobile:
     dependencies:
@@ -37,10 +43,10 @@ importers:
         version: 5.108.4(@types/react@18.3.32)(react@18.2.0)
       '@trpc/client':
         specifier: ^11.0.0-rc.446
-        version: 11.32.2(@trpc/server@11.32.2(next@14.2.35(@babel/core@7.29.16)(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.2.0))(react@18.2.0))(typescript@5.9.3))(typescript@5.9.3)
+        version: 11.32.2(@trpc/server@11.32.2(next@14.2.35(@babel/core@7.29.16)(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.2.0))(react@18.2.0))(typescript@5.7.2))(typescript@5.7.2)
       '@trpc/react-query':
         specifier: ^11.0.0-rc.446
-        version: 11.32.2(@tanstack/react-query@5.108.4(@types/react@18.3.32)(react@18.2.0))(@trpc/client@11.32.2(@trpc/server@11.32.2(next@14.2.35(@babel/core@7.29.16)(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.2.0))(react@18.2.0))(typescript@5.9.3))(typescript@5.9.3))(@trpc/server@11.32.2(next@14.2.35(@babel/core@7.29.16)(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.2.0))(react@18.2.0))(typescript@5.9.3))(react@18.2.0)(typescript@5.9.3)
+        version: 11.32.2(@tanstack/react-query@5.108.4(@types/react@18.3.32)(react@18.2.0))(@trpc/client@11.32.2(@trpc/server@11.32.2(next@14.2.35(@babel/core@7.29.16)(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.2.0))(react@18.2.0))(typescript@5.7.2))(typescript@5.7.2))(@trpc/server@11.32.2(next@14.2.35(@babel/core@7.29.16)(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.2.0))(react@18.2.0))(typescript@5.7.2))(react@18.2.0)(typescript@5.7.2)
       '@ultra/api':
         specifier: workspace:*
         version: link:../../packages/api
@@ -94,8 +100,8 @@ importers:
         specifier: ^18.3.3
         version: 18.3.32
       typescript:
-        specifier: ^5.5.4
-        version: 5.9.3
+        specifier: 'catalog:'
+        version: 5.7.2
 
   apps/web:
     dependencies:
@@ -104,13 +110,13 @@ importers:
         version: 5.108.4(@types/react@18.3.32)(react@18.3.1)
       '@trpc/client':
         specifier: ^11.0.0-rc.446
-        version: 11.32.2(@trpc/server@11.32.2(next@14.2.35(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.9.3))(typescript@5.9.3)
+        version: 11.32.2(@trpc/server@11.32.2(next@14.2.35(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.7.2))(typescript@5.7.2)
       '@trpc/react-query':
         specifier: ^11.0.0-rc.446
-        version: 11.32.2(@tanstack/react-query@5.108.4(@types/react@18.3.32)(react@18.3.1))(@trpc/client@11.32.2(@trpc/server@11.32.2(next@14.2.35(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.9.3))(typescript@5.9.3))(@trpc/server@11.32.2(next@14.2.35(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.9.3))(react@18.3.1)(typescript@5.9.3)
+        version: 11.32.2(@tanstack/react-query@5.108.4(@types/react@18.3.32)(react@18.3.1))(@trpc/client@11.32.2(@trpc/server@11.32.2(next@14.2.35(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.7.2))(typescript@5.7.2))(@trpc/server@11.32.2(next@14.2.35(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.7.2))(react@18.3.1)(typescript@5.7.2)
       '@trpc/server':
         specifier: ^11.0.0-rc.446
-        version: 11.32.2(next@14.2.35(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.9.3)
+        version: 11.32.2(next@14.2.35(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.7.2)
       '@ultra/api':
         specifier: workspace:*
         version: link:../../packages/api
@@ -156,16 +162,19 @@ importers:
         version: 8.57.1
       eslint-config-next:
         specifier: ^14.2.5
-        version: 14.2.35(eslint@8.57.1)(typescript@5.9.3)
+        version: 14.2.35(eslint@8.57.1)(typescript@5.7.2)
       postcss:
         specifier: ^8.4.41
         version: 8.5.34
       tailwindcss:
         specifier: ^3.4.9
         version: 3.4.19(tsx@4.23.15)(yaml@2.9.1)
+      tsconfig-paths-webpack-plugin:
+        specifier: ^4.2.0
+        version: 4.2.0
       typescript:
-        specifier: ^5.5.4
-        version: 5.9.3
+        specifier: ^5.7.2
+        version: 5.7.2
 
   packages/api:
     dependencies:
@@ -180,7 +189,7 @@ importers:
         version: 8.55.2
       '@trpc/server':
         specifier: ^11.0.0-rc.446
-        version: 11.32.2(next@14.2.35(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.9.3)
+        version: 11.32.2(next@14.2.35(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.7.2)
       '@ultra/db':
         specifier: workspace:*
         version: link:../db
@@ -204,8 +213,8 @@ importers:
         specifier: ^4.16.2
         version: 4.23.15
       typescript:
-        specifier: ^5.5.4
-        version: 5.9.3
+        specifier: 'catalog:'
+        version: 5.7.2
       vitest:
         specifier: ^2.0.5
         version: 2.1.9(@types/node@22.20.7)(terser@5.51.4)
@@ -226,8 +235,8 @@ importers:
         specifier: ^4.16.2
         version: 4.23.15
       typescript:
-        specifier: ^5.5.4
-        version: 5.9.3
+        specifier: 'catalog:'
+        version: 5.7.2
 
 packages:
 
@@ -1356,7 +1365,7 @@ packages:
 
   '@expo/bunyan@4.0.1':
     resolution: {integrity: sha512-+Lla7nYSiHZirgK+U/uYzsLv/X+HaJienbD5AKX1UQZHYfWaP+9uuQluRB4GrEVWF0GZ7vEVp/jzaOT9k/SQlg==}
-    engines: {node: '>=0.10.0'}
+    engines: {'0': node >=0.10.0}
 
   '@expo/cli@0.18.31':
     resolution: {integrity: sha512-v9llw9fT3Uv+TCM6Xllo54t672CuYtinEQZ2LPJ2EJsCwuTc4Cd2gXQaouuIVD21VoeGQnr5JtJuWbF97sBKzQ==}
@@ -3456,6 +3465,10 @@ packages:
 
   end-of-stream@1.4.5:
     resolution: {integrity: sha512-ooEGc6HP26xXq/N+GCGOT0JKCLDGrq2bQUZrQ7gyrJiZANJ/8YDTxTpQBXGMn+WbIQXNVpyWymm7KYVICQnyOg==}
+
+  enhanced-resolve@5.27.0:
+    resolution: {integrity: sha512-Do6BB2xzlcc/odFg+XEYyneAx4T/WfywO71yw9ePS2tVfRsf7JVR4mUeELadIeHzixkzbG5DpluiEFPi2WGfYQ==}
+    engines: {node: '>=10.13.0'}
 
   entities@4.5.0:
     resolution: {integrity: sha512-V0hjH4dGPh9Ao5p0MoRY6BVqtwCjhz6vI5LT8AJ55H+4g9/4vbHx1I54fS0XuclLhDHArPQCiMjDxjaL8fPxhw==}
@@ -6012,6 +6025,10 @@ packages:
     engines: {node: '>=14.0.0'}
     hasBin: true
 
+  tapable@2.3.4:
+    resolution: {integrity: sha512-NHFiWnAbMJxNNpBwiO7jJVGDuqMxT9/oV8v57RR+fgBQShkJil5inGD8/xWy0hjLyHQyX1tu27QANhlz3KBqCg==}
+    engines: {node: '>=6'}
+
   tar@6.2.1:
     resolution: {integrity: sha512-DZ4yORTwrbTj/7MZYq2w+/ZFdI6OZ/f9SFHR+71gIVUZhOQPHzVCLpvRnPgyaMpfWxxk/4ONva3GQSyNIKRv6A==}
     engines: {node: '>=10'}
@@ -6115,8 +6132,16 @@ packages:
   ts-interface-checker@0.1.13:
     resolution: {integrity: sha512-Y/arvbn+rrz3JCKl9C4kVNfTfSm2/mEp5FSz5EsZSANGPSlQrpRI5M4PKF+mJnE52jOO90PnPSc3Ur3bTQw0gA==}
 
+  tsconfig-paths-webpack-plugin@4.2.0:
+    resolution: {integrity: sha512-zbem3rfRS8BgeNK50Zz5SIQgXzLafiHjOwUAvk/38/o1jHn/V5QAgVUcz884or7WYcPaH3N2CIfUc2u0ul7UcA==}
+    engines: {node: '>=10.13.0'}
+
   tsconfig-paths@3.15.0:
     resolution: {integrity: sha512-2Ac2RgzDe/cn48GvOe3M+o82pEFewD3UPbyoUHHdKasHwJKjds4fLXWf/Ux5kATBKN20oaFGu+jbElp1pos0mg==}
+
+  tsconfig-paths@4.2.0:
+    resolution: {integrity: sha512-NoZ4roiN7LnbKn9QqE1amc9DJfzvZXxF4xDavcOWt1BPkdx+m+0gJuPM+S0vCe7zTJMYUP0R8pO2XMr+Y8oLIg==}
+    engines: {node: '>=6'}
 
   tslib@1.14.1:
     resolution: {integrity: sha512-Xni35NKzjgMrwevysHTCArtLDpPvye8zV/0E4EyYn43P7/7qvQwPh9BGkHewbMulVntbigmcT7rdX3BNo9wRJg==}
@@ -6181,8 +6206,8 @@ packages:
     resolution: {integrity: sha512-r+7YvGfM5TkTiDQ5EqWi/Z4L4KP3jUI+YCmTtWg1tmTHUw6xladLJqzR2heMaHBIM0TTFLZmn/EkIaEHYs/bIA==}
     engines: {node: '>= 0.4'}
 
-  typescript@5.9.3:
-    resolution: {integrity: sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==}
+  typescript@5.7.2:
+    resolution: {integrity: sha512-i5t66RHxDvVN40HfDd1PsEThGNnlMCMT3jMUuoh9/0TaqWevNontacunWyN02LA9/fIbEWlcHZcgTKb9QoaLfg==}
     engines: {node: '>=14.17'}
     hasBin: true
 
@@ -9332,41 +9357,41 @@ snapshots:
     optionalDependencies:
       '@types/react': 18.3.32
 
-  '@trpc/client@11.32.2(@trpc/server@11.32.2(next@14.2.35(@babel/core@7.29.16)(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.2.0))(react@18.2.0))(typescript@5.9.3))(typescript@5.9.3)':
+  '@trpc/client@11.32.2(@trpc/server@11.32.2(next@14.2.35(@babel/core@7.29.16)(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.2.0))(react@18.2.0))(typescript@5.7.2))(typescript@5.7.2)':
     dependencies:
-      '@trpc/server': 11.32.2(next@14.2.35(@babel/core@7.29.16)(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.2.0))(react@18.2.0))(typescript@5.9.3)
-      typescript: 5.9.3
+      '@trpc/server': 11.32.2(next@14.2.35(@babel/core@7.29.16)(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.2.0))(react@18.2.0))(typescript@5.7.2)
+      typescript: 5.7.2
 
-  '@trpc/client@11.32.2(@trpc/server@11.32.2(next@14.2.35(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.9.3))(typescript@5.9.3)':
+  '@trpc/client@11.32.2(@trpc/server@11.32.2(next@14.2.35(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.7.2))(typescript@5.7.2)':
     dependencies:
-      '@trpc/server': 11.32.2(next@14.2.35(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.9.3)
-      typescript: 5.9.3
+      '@trpc/server': 11.32.2(next@14.2.35(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.7.2)
+      typescript: 5.7.2
 
-  '@trpc/react-query@11.32.2(@tanstack/react-query@5.108.4(@types/react@18.3.32)(react@18.2.0))(@trpc/client@11.32.2(@trpc/server@11.32.2(next@14.2.35(@babel/core@7.29.16)(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.2.0))(react@18.2.0))(typescript@5.9.3))(typescript@5.9.3))(@trpc/server@11.32.2(next@14.2.35(@babel/core@7.29.16)(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.2.0))(react@18.2.0))(typescript@5.9.3))(react@18.2.0)(typescript@5.9.3)':
+  '@trpc/react-query@11.32.2(@tanstack/react-query@5.108.4(@types/react@18.3.32)(react@18.2.0))(@trpc/client@11.32.2(@trpc/server@11.32.2(next@14.2.35(@babel/core@7.29.16)(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.2.0))(react@18.2.0))(typescript@5.7.2))(typescript@5.7.2))(@trpc/server@11.32.2(next@14.2.35(@babel/core@7.29.16)(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.2.0))(react@18.2.0))(typescript@5.7.2))(react@18.2.0)(typescript@5.7.2)':
     dependencies:
       '@tanstack/react-query': 5.108.4(@types/react@18.3.32)(react@18.2.0)
-      '@trpc/client': 11.32.2(@trpc/server@11.32.2(next@14.2.35(@babel/core@7.29.16)(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.2.0))(react@18.2.0))(typescript@5.9.3))(typescript@5.9.3)
-      '@trpc/server': 11.32.2(next@14.2.35(@babel/core@7.29.16)(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.2.0))(react@18.2.0))(typescript@5.9.3)
+      '@trpc/client': 11.32.2(@trpc/server@11.32.2(next@14.2.35(@babel/core@7.29.16)(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.2.0))(react@18.2.0))(typescript@5.7.2))(typescript@5.7.2)
+      '@trpc/server': 11.32.2(next@14.2.35(@babel/core@7.29.16)(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.2.0))(react@18.2.0))(typescript@5.7.2)
       react: 18.2.0
-      typescript: 5.9.3
+      typescript: 5.7.2
 
-  '@trpc/react-query@11.32.2(@tanstack/react-query@5.108.4(@types/react@18.3.32)(react@18.3.1))(@trpc/client@11.32.2(@trpc/server@11.32.2(next@14.2.35(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.9.3))(typescript@5.9.3))(@trpc/server@11.32.2(next@14.2.35(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.9.3))(react@18.3.1)(typescript@5.9.3)':
+  '@trpc/react-query@11.32.2(@tanstack/react-query@5.108.4(@types/react@18.3.32)(react@18.3.1))(@trpc/client@11.32.2(@trpc/server@11.32.2(next@14.2.35(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.7.2))(typescript@5.7.2))(@trpc/server@11.32.2(next@14.2.35(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.7.2))(react@18.3.1)(typescript@5.7.2)':
     dependencies:
       '@tanstack/react-query': 5.108.4(@types/react@18.3.32)(react@18.3.1)
-      '@trpc/client': 11.32.2(@trpc/server@11.32.2(next@14.2.35(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.9.3))(typescript@5.9.3)
-      '@trpc/server': 11.32.2(next@14.2.35(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.9.3)
+      '@trpc/client': 11.32.2(@trpc/server@11.32.2(next@14.2.35(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.7.2))(typescript@5.7.2)
+      '@trpc/server': 11.32.2(next@14.2.35(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.7.2)
       react: 18.3.1
-      typescript: 5.9.3
+      typescript: 5.7.2
 
-  '@trpc/server@11.32.2(next@14.2.35(@babel/core@7.29.16)(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.2.0))(react@18.2.0))(typescript@5.9.3)':
+  '@trpc/server@11.32.2(next@14.2.35(@babel/core@7.29.16)(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.2.0))(react@18.2.0))(typescript@5.7.2)':
     dependencies:
-      typescript: 5.9.3
+      typescript: 5.7.2
     optionalDependencies:
       next: 14.2.35(@babel/core@7.29.16)(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.2.0))(react@18.2.0)
 
-  '@trpc/server@11.32.2(next@14.2.35(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.9.3)':
+  '@trpc/server@11.32.2(next@14.2.35(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.7.2)':
     dependencies:
-      typescript: 5.9.3
+      typescript: 5.7.2
     optionalDependencies:
       next: 14.2.35(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
 
@@ -9477,42 +9502,42 @@ snapshots:
     dependencies:
       '@types/yargs-parser': 21.0.3
 
-  '@typescript-eslint/eslint-plugin@8.74.0(@typescript-eslint/parser@8.74.0(eslint@8.57.1)(typescript@5.9.3))(eslint@8.57.1)(typescript@5.9.3)':
+  '@typescript-eslint/eslint-plugin@8.74.0(@typescript-eslint/parser@8.74.0(eslint@8.57.1)(typescript@5.7.2))(eslint@8.57.1)(typescript@5.7.2)':
     dependencies:
       '@eslint-community/regexpp': 4.12.4
-      '@typescript-eslint/parser': 8.74.0(eslint@8.57.1)(typescript@5.9.3)
+      '@typescript-eslint/parser': 8.74.0(eslint@8.57.1)(typescript@5.7.2)
       '@typescript-eslint/scope-manager': 8.74.0
-      '@typescript-eslint/type-utils': 8.74.0(eslint@8.57.1)(typescript@5.9.3)
-      '@typescript-eslint/utils': 8.74.0(eslint@8.57.1)(typescript@5.9.3)
+      '@typescript-eslint/type-utils': 8.74.0(eslint@8.57.1)(typescript@5.7.2)
+      '@typescript-eslint/utils': 8.74.0(eslint@8.57.1)(typescript@5.7.2)
       '@typescript-eslint/visitor-keys': 8.74.0
       eslint: 8.57.1
       ignore: 7.0.17
       natural-compare: 1.4.0
-      ts-api-utils: 2.5.0(typescript@5.9.3)
-      typescript: 5.9.3
+      ts-api-utils: 2.5.0(typescript@5.7.2)
+      typescript: 5.7.2
     transitivePeerDependencies:
       - '@typescript/native'
       - supports-color
 
-  '@typescript-eslint/parser@8.74.0(eslint@8.57.1)(typescript@5.9.3)':
+  '@typescript-eslint/parser@8.74.0(eslint@8.57.1)(typescript@5.7.2)':
     dependencies:
       '@typescript-eslint/scope-manager': 8.74.0
       '@typescript-eslint/types': 8.74.0
-      '@typescript-eslint/typescript-estree': 8.74.0(typescript@5.9.3)
+      '@typescript-eslint/typescript-estree': 8.74.0(typescript@5.7.2)
       '@typescript-eslint/visitor-keys': 8.74.0
       debug: 4.4.3
       eslint: 8.57.1
-      typescript: 5.9.3
+      typescript: 5.7.2
     transitivePeerDependencies:
       - '@typescript/native'
       - supports-color
 
-  '@typescript-eslint/project-service@8.74.0(typescript@5.9.3)':
+  '@typescript-eslint/project-service@8.74.0(typescript@5.7.2)':
     dependencies:
-      '@typescript-eslint/tsconfig-utils': 8.74.0(typescript@5.9.3)
+      '@typescript-eslint/tsconfig-utils': 8.74.0(typescript@5.7.2)
       '@typescript-eslint/types': 8.74.0
       debug: 4.4.3
-      typescript: 5.9.3
+      typescript: 5.7.2
     transitivePeerDependencies:
       - supports-color
 
@@ -9521,48 +9546,48 @@ snapshots:
       '@typescript-eslint/types': 8.74.0
       '@typescript-eslint/visitor-keys': 8.74.0
 
-  '@typescript-eslint/tsconfig-utils@8.74.0(typescript@5.9.3)':
+  '@typescript-eslint/tsconfig-utils@8.74.0(typescript@5.7.2)':
     dependencies:
-      typescript: 5.9.3
+      typescript: 5.7.2
 
-  '@typescript-eslint/type-utils@8.74.0(eslint@8.57.1)(typescript@5.9.3)':
+  '@typescript-eslint/type-utils@8.74.0(eslint@8.57.1)(typescript@5.7.2)':
     dependencies:
       '@typescript-eslint/types': 8.74.0
-      '@typescript-eslint/typescript-estree': 8.74.0(typescript@5.9.3)
-      '@typescript-eslint/utils': 8.74.0(eslint@8.57.1)(typescript@5.9.3)
+      '@typescript-eslint/typescript-estree': 8.74.0(typescript@5.7.2)
+      '@typescript-eslint/utils': 8.74.0(eslint@8.57.1)(typescript@5.7.2)
       debug: 4.4.3
       eslint: 8.57.1
-      ts-api-utils: 2.5.0(typescript@5.9.3)
-      typescript: 5.9.3
+      ts-api-utils: 2.5.0(typescript@5.7.2)
+      typescript: 5.7.2
     transitivePeerDependencies:
       - '@typescript/native'
       - supports-color
 
   '@typescript-eslint/types@8.74.0': {}
 
-  '@typescript-eslint/typescript-estree@8.74.0(typescript@5.9.3)':
+  '@typescript-eslint/typescript-estree@8.74.0(typescript@5.7.2)':
     dependencies:
-      '@typescript-eslint/project-service': 8.74.0(typescript@5.9.3)
-      '@typescript-eslint/tsconfig-utils': 8.74.0(typescript@5.9.3)
+      '@typescript-eslint/project-service': 8.74.0(typescript@5.7.2)
+      '@typescript-eslint/tsconfig-utils': 8.74.0(typescript@5.7.2)
       '@typescript-eslint/types': 8.74.0
       '@typescript-eslint/visitor-keys': 8.74.0
       debug: 4.4.3
       minimatch: 11.0.9
       semver: 7.8.6
       tinyglobby: 0.2.17
-      ts-api-utils: 2.5.0(typescript@5.9.3)
-      typescript: 5.9.3
+      ts-api-utils: 2.5.0(typescript@5.7.2)
+      typescript: 5.7.2
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/utils@8.74.0(eslint@8.57.1)(typescript@5.9.3)':
+  '@typescript-eslint/utils@8.74.0(eslint@8.57.1)(typescript@5.7.2)':
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@8.57.1)
       '@typescript-eslint/scope-manager': 8.74.0
       '@typescript-eslint/types': 8.74.0
-      '@typescript-eslint/typescript-estree': 8.74.0(typescript@5.9.3)
+      '@typescript-eslint/typescript-estree': 8.74.0(typescript@5.7.2)
       eslint: 8.57.1
-      typescript: 5.9.3
+      typescript: 5.7.2
     transitivePeerDependencies:
       - '@typescript/native'
       - supports-color
@@ -10499,6 +10524,11 @@ snapshots:
     dependencies:
       once: 1.4.0
 
+  enhanced-resolve@5.27.0:
+    dependencies:
+      graceful-fs: 4.2.12
+      tapable: 2.3.4
+
   entities@4.5.0: {}
 
   env-editor@0.4.2: {}
@@ -10696,21 +10726,21 @@ snapshots:
 
   escape-string-regexp@4.0.0: {}
 
-  eslint-config-next@14.2.35(eslint@8.57.1)(typescript@5.9.3):
+  eslint-config-next@14.2.35(eslint@8.57.1)(typescript@5.7.2):
     dependencies:
       '@next/eslint-plugin-next': 14.2.35
       '@rushstack/eslint-patch': 1.16.1
-      '@typescript-eslint/eslint-plugin': 8.74.0(@typescript-eslint/parser@8.74.0(eslint@8.57.1)(typescript@5.9.3))(eslint@8.57.1)(typescript@5.9.3)
-      '@typescript-eslint/parser': 8.74.0(eslint@8.57.1)(typescript@5.9.3)
+      '@typescript-eslint/eslint-plugin': 8.74.0(@typescript-eslint/parser@8.74.0(eslint@8.57.1)(typescript@5.7.2))(eslint@8.57.1)(typescript@5.7.2)
+      '@typescript-eslint/parser': 8.74.0(eslint@8.57.1)(typescript@5.7.2)
       eslint: 8.57.1
       eslint-import-resolver-node: 0.3.10
       eslint-import-resolver-typescript: 3.10.1(eslint-plugin-import@2.32.0)(eslint@8.57.1)
-      eslint-plugin-import: 2.32.0(@typescript-eslint/parser@8.74.0(eslint@8.57.1)(typescript@5.9.3))(eslint-import-resolver-typescript@3.10.1)(eslint@8.57.1)
+      eslint-plugin-import: 2.32.0(@typescript-eslint/parser@8.74.0(eslint@8.57.1)(typescript@5.7.2))(eslint-import-resolver-typescript@3.10.1)(eslint@8.57.1)
       eslint-plugin-jsx-a11y: 6.10.2(eslint@8.57.1)
       eslint-plugin-react: 7.37.5(eslint@8.57.1)
       eslint-plugin-react-hooks: 5.0.0-canary-7118f5dd7-20230705(eslint@8.57.1)
     optionalDependencies:
-      typescript: 5.9.3
+      typescript: 5.7.2
     transitivePeerDependencies:
       - '@typescript/native'
       - eslint-import-resolver-webpack
@@ -10736,22 +10766,22 @@ snapshots:
       tinyglobby: 0.2.17
       unrs-resolver: 1.13.0
     optionalDependencies:
-      eslint-plugin-import: 2.32.0(@typescript-eslint/parser@8.74.0(eslint@8.57.1)(typescript@5.9.3))(eslint-import-resolver-typescript@3.10.1)(eslint@8.57.1)
+      eslint-plugin-import: 2.32.0(@typescript-eslint/parser@8.74.0(eslint@8.57.1)(typescript@5.7.2))(eslint-import-resolver-typescript@3.10.1)(eslint@8.57.1)
     transitivePeerDependencies:
       - supports-color
 
-  eslint-module-utils@2.14.0(@typescript-eslint/parser@8.74.0(eslint@8.57.1)(typescript@5.9.3))(eslint-import-resolver-node@0.3.10)(eslint-import-resolver-typescript@3.10.1(eslint-plugin-import@2.32.0)(eslint@8.57.1))(eslint@8.57.1):
+  eslint-module-utils@2.14.0(@typescript-eslint/parser@8.74.0(eslint@8.57.1)(typescript@5.7.2))(eslint-import-resolver-node@0.3.10)(eslint-import-resolver-typescript@3.10.1(eslint-plugin-import@2.32.0)(eslint@8.57.1))(eslint@8.57.1):
     dependencies:
       debug: 3.2.7
     optionalDependencies:
-      '@typescript-eslint/parser': 8.74.0(eslint@8.57.1)(typescript@5.9.3)
+      '@typescript-eslint/parser': 8.74.0(eslint@8.57.1)(typescript@5.7.2)
       eslint: 8.57.1
       eslint-import-resolver-node: 0.3.10
       eslint-import-resolver-typescript: 3.10.1(eslint-plugin-import@2.32.0)(eslint@8.57.1)
     transitivePeerDependencies:
       - supports-color
 
-  eslint-plugin-import@2.32.0(@typescript-eslint/parser@8.74.0(eslint@8.57.1)(typescript@5.9.3))(eslint-import-resolver-typescript@3.10.1)(eslint@8.57.1):
+  eslint-plugin-import@2.32.0(@typescript-eslint/parser@8.74.0(eslint@8.57.1)(typescript@5.7.2))(eslint-import-resolver-typescript@3.10.1)(eslint@8.57.1):
     dependencies:
       '@rtsao/scc': 1.1.0
       array-includes: 3.2.0
@@ -10762,7 +10792,7 @@ snapshots:
       doctrine: 2.1.0
       eslint: 8.57.1
       eslint-import-resolver-node: 0.3.10
-      eslint-module-utils: 2.14.0(@typescript-eslint/parser@8.74.0(eslint@8.57.1)(typescript@5.9.3))(eslint-import-resolver-node@0.3.10)(eslint-import-resolver-typescript@3.10.1(eslint-plugin-import@2.32.0)(eslint@8.57.1))(eslint@8.57.1)
+      eslint-module-utils: 2.14.0(@typescript-eslint/parser@8.74.0(eslint@8.57.1)(typescript@5.7.2))(eslint-import-resolver-node@0.3.10)(eslint-import-resolver-typescript@3.10.1(eslint-plugin-import@2.32.0)(eslint@8.57.1))(eslint@8.57.1)
       hasown: 2.0.4
       is-core-module: 2.18.0
       is-glob: 4.0.3
@@ -10774,7 +10804,7 @@ snapshots:
       string.prototype.trimend: 1.0.10
       tsconfig-paths: 3.15.0
     optionalDependencies:
-      '@typescript-eslint/parser': 8.74.0(eslint@8.57.1)(typescript@5.9.3)
+      '@typescript-eslint/parser': 8.74.0(eslint@8.57.1)(typescript@5.7.2)
     transitivePeerDependencies:
       - eslint-import-resolver-typescript
       - eslint-import-resolver-webpack
@@ -13627,6 +13657,8 @@ snapshots:
       - tsx
       - yaml
 
+  tapable@2.3.4: {}
+
   tar@6.2.1:
     dependencies:
       chownr: 2.0.0
@@ -13722,16 +13754,29 @@ snapshots:
 
   trim-right@1.0.1: {}
 
-  ts-api-utils@2.5.0(typescript@5.9.3):
+  ts-api-utils@2.5.0(typescript@5.7.2):
     dependencies:
-      typescript: 5.9.3
+      typescript: 5.7.2
 
   ts-interface-checker@0.1.13: {}
+
+  tsconfig-paths-webpack-plugin@4.2.0:
+    dependencies:
+      chalk: 4.1.2
+      enhanced-resolve: 5.27.0
+      tapable: 2.3.4
+      tsconfig-paths: 4.2.0
 
   tsconfig-paths@3.15.0:
     dependencies:
       '@types/json5': 0.0.29
       json5: 1.0.2
+      minimist: 1.2.8
+      strip-bom: 3.0.0
+
+  tsconfig-paths@4.2.0:
+    dependencies:
+      json5: 2.2.3
       minimist: 1.2.8
       strip-bom: 3.0.0
 
@@ -13813,7 +13858,7 @@ snapshots:
       typed-array-buffer: 1.0.3
       typed-array-byte-offset: 1.0.5
 
-  typescript@5.9.3: {}
+  typescript@5.7.2: {}
 
   ua-parser-js@0.7.41: {}
 

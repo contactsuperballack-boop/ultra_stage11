@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../../../lib/trpc";
 
 function timeAgo(date: string | Date) {
   const diffMs = Date.now() - new Date(date).getTime();

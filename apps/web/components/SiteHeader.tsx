@@ -4,8 +4,8 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
-import { session } from "@/lib/session";
-import { HOME_SERVICES_ENABLED } from "@/lib/featureFlags";
+import { session } from "../lib/session";
+import { HOME_SERVICES_ENABLED } from "../lib/featureFlags";
 
 // The five top-level categories. Services is ALWAYS present: when the
 // Phase 2 freeze is on, /services itself renders the "coming soon" page

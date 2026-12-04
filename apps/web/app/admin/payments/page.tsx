@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../../../lib/trpc";
 import { Loader2, Search } from "lucide-react";
 
 function formatNaira(n: bigint | number) {

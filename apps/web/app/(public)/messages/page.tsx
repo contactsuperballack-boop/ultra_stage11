@@ -1,8 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { trpc } from "@/lib/trpc";
-import { InspectionCards } from "@/components/InspectionCards";
+import { trpc } from "../../../lib/trpc";
+import { InspectionCards } from "../../../components/InspectionCards";
 import { Check } from "lucide-react";
 
 export default function MessagesPage() {

@@ -2,8 +2,8 @@
 
 import Link from "next/link";
 import type { ElementType } from "react";
-import { trpc } from "@/lib/trpc";
-import { RouteGuard } from "@/components/RouteGuard";
+import { trpc } from "../../../lib/trpc";
+import { RouteGuard } from "../../../components/RouteGuard";
 import { Bookmark, CalendarDays, ClipboardList, Heart, MessageCircle, Bell, Wrench, ArrowUpRight } from "lucide-react";
 
 function Stat({ label, value, icon: Icon, href }: { label: string; value: number | null; icon: ElementType; href: string }) {

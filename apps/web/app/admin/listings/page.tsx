@@ -1,9 +1,9 @@
 "use client";
 
 import { useState } from "react";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../../../lib/trpc";
 import { AlertTriangle, Image as ImageIcon, FileText, ExternalLink } from "lucide-react";
-import { ModelViewer } from "@/components/ModelViewer";
+import { ModelViewer } from "../../../components/ModelViewer";
 
 function formatNaira(n: bigint | number) {
   const num = Number(n);

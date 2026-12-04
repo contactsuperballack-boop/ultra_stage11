@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { splitList } from "@ultra/db/src/textLists";
 import { extractYouTubeVideoId } from "@ultra/db/src/youtube";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../../../lib/trpc";
 import { Loader2, Check } from "lucide-react";
 
 export default function PartnerProfilePage() {

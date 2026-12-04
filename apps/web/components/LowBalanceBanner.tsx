@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../lib/trpc";
 import { AlertTriangle } from "lucide-react";
 
 function formatNaira(n: bigint | number) {

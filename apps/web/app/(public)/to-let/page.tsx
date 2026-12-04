@@ -1,6 +1,6 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
-import { ListingsBrowser } from "@/components/ListingsBrowser";
+import { ListingsBrowser } from "../../../components/ListingsBrowser";
 
 export const metadata: Metadata = {
   title: "Properties to let in Abuja — ULTRA",

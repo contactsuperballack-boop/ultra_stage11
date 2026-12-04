@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { Building2 } from "lucide-react";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../lib/trpc";
 
 const naira = (n: number | null) => (n == null ? "" : `₦${Number(n).toLocaleString("en-NG")}`);
 

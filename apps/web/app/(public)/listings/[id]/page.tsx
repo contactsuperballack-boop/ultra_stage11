@@ -2,15 +2,15 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../../../../lib/trpc";
 import { Check, MapPin, BedDouble, Bath, Ruler, Flag, X, Heart, Share2, CalendarCheck, HelpCircle, ScrollText, Compass, HandCoins, ImageOff } from "lucide-react";
-import { RealtorVerificationBadges, ListingVerificationBadges } from "@/components/VerificationBadges";
+import { RealtorVerificationBadges, ListingVerificationBadges } from "../../../../components/VerificationBadges";
 import { featureLabels } from "@ultra/db/src/listingFeatures";
 import { inheritedCredits } from "@ultra/db/src/development";
-import { ProjectInformation, OwnerStatement, PropertyFilm, LocationMap } from "@/components/ListingProfileSections";
-import { ModelViewer } from "@/components/ModelViewer";
-import { InspectionRequestModal } from "@/components/InspectionRequestModal";
-import { MORTGAGE_ENABLED } from "@/lib/featureFlags";
+import { ProjectInformation, OwnerStatement, PropertyFilm, LocationMap } from "../../../../components/ListingProfileSections";
+import { ModelViewer } from "../../../../components/ModelViewer";
+import { InspectionRequestModal } from "../../../../components/InspectionRequestModal";
+import { MORTGAGE_ENABLED } from "../../../../lib/featureFlags";
 
 function formatNaira(n: bigint | number) {
   const num = Number(n);

@@ -2,8 +2,8 @@
 
 import Link from "next/link";
 import { ArrowLeftRight, X } from "lucide-react";
-import { trpc } from "@/lib/trpc";
-import { useCompare } from "@/components/CompareProvider";
+import { trpc } from "../../../lib/trpc";
+import { useCompare } from "../../../components/CompareProvider";
 
 function formatPrice(value: bigint | number, frequency?: string, type?: string) {
   const amount = Number(value);

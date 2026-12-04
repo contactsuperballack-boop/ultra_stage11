@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../../lib/trpc";
 import { Activity, AlertTriangle, ClipboardList, CreditCard, Headset, Home, MessageSquare, Users } from "lucide-react";
 
 const naira = (value: bigint | number) => `₦${Number(value).toLocaleString()}`;

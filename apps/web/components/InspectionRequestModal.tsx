@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { usePathname } from "next/navigation";
 import { X } from "lucide-react";
-import { trpc } from "@/lib/trpc";
+import { trpc } from "../lib/trpc";
 // Deep import: pure rules (kinds, slots, date window), no Prisma in the browser bundle.
 import { INSPECTION_KINDS, INSPECTION_SLOTS, MAX_ADVANCE_DAYS, todayInNigeria, validateInspectionDate, type InspectionKind, type InspectionSlot } from "@ultra/db/src/inspection";
 
