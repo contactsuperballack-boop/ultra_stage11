@@ -1,5 +1,5 @@
 {
-  "": "https://turbo.build/schema.json",
+  "$schema": "https://turbo.build/schema.json",
   "globalEnv": [
     "DATABASE_URL",
     "DATABASE_URL_POOLED",
